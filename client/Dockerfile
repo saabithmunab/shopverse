@@ -18,6 +18,8 @@ RUN npm run build
 # Stage 2: Serve React using Nginx
 FROM nginx:stable-alpine
 
+RUN apk upgrade --no-cache
+
 # Copy Nginx configuration
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
