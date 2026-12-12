@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: mohamedsaabith342/shopverse-backend:28573245a2f961dff15eeb0501a67df97b733b84
+          image: mohamedsaabith342/shopverse-backend:2f28f0128042f9baf9f7ecedc17981fdb94a188d
 
           ports:
             - containerPort: 5000
